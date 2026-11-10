@@ -161,8 +161,6 @@ class Student { // SYNTAX: class <NameOfClass>
             // the parameter "age" shadows the field "age"
             // using this->age explicitly tells the compiler we mean the object's field
             // this is called shadowing (2 variables having the same name but in different contexts)
-            if (name == nullptr)
-                name = "";
             this->name = new char[std::strlen(name) + 1]; // +1 for '\0' !!
             std::strcpy(this->name, name);
             std::cout << "Parameterized constructor called" << std::endl;
